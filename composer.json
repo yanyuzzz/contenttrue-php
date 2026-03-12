@@ -1,0 +1,17 @@
+{
+    "name": "yanyuzzz/contenttrue-php",
+    "description": "The unofficial PHP SDK for ContentTrue - AI Text Detection and Plagiarism Checker API.",
+    "type": "library",
+    "homepage": "https://contenttrue.org",
+    "keywords": ["ai detection", "plagiarism checker", "text analysis", "contenttrue", "chatgpt detector"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alex Yan",
+            "email": "your-email@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.2.0"
+    }
+}
